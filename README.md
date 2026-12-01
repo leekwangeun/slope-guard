@@ -2,6 +2,8 @@
 
 상황 적응형 속도 제어기 (개인형 이동수단) 웹 시연 페이지
 
+공학설계입문 5조: 이광은, 윤지원, 이은택, 이승혁
+
 - 바로 보기: https://leekwangeun.github.io/slope-guard/
 - 설계도: https://leekwangeun.github.io/slope-guard/#model
 - 경사 주행 시뮬레이션: https://leekwangeun.github.io/slope-guard/#sim

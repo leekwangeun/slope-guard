@@ -34,6 +34,7 @@
     width: min(100%, max(400px, calc(720px * var(--u)))); pointer-events: auto; }
   .head { display: grid; justify-items: start; }
   .kicker { margin: 0; font-size: max(12px, calc(20px * var(--u))); letter-spacing: 0.06em; color: var(--dark); }
+  .kicker .team { display: inline-block; margin-left: 1.1em; white-space: nowrap; color: var(--ink); }
   .head h1 { margin: max(6px, calc(12px * var(--u))) 0 max(12px, calc(26px * var(--u)));
     font: 800 max(46px, calc(132px * var(--u)))/0.95 'Segoe UI', var(--font); letter-spacing: -0.03em; white-space: nowrap; }
   .tagline { margin: 0; font-size: max(15px, calc(30px * var(--u))); font-weight: 600; color: var(--dark); }
@@ -506,7 +507,7 @@
 <main id="menu" class="screen off">
   <div class="stack">
     <div class="head">
-      <p class="kicker" style="--i: 0">공학설계입문 5조 시뮬레이션</p>
+      <p class="kicker" style="--i: 0">공학설계입문 5조<span class="team">이광은, 윤지원, 이은택, 이승혁</span></p>
       <h1 style="--i: 1">Slope Guard</h1>
       <p class="tagline" style="--i: 2">상황 적응형 속도 제어기 (개인형 이동수단)</p>
     </div>
